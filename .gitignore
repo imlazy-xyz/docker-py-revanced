@@ -12,3 +12,6 @@ status.md
 apks/*
 *.rvp
 *.backup
+
+# Share Claude Code project settings despite the *.json rule above
+!.claude/settings.json
